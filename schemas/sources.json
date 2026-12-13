@@ -1,0 +1,20 @@
+{
+  "biome": "https://biomejs.dev/schemas/2.6.8/schema.json",
+  "cargo": "https://www.schemastore.org/cargo.json",
+  "dependabot": "https://www.schemastore.org/dependabot-2.0.json",
+  "globaljson": "https://www.schemastore.org/global.json",
+  "golangci": "https://raw.githubusercontent.com/golangci/golangci-lint/v2.15.0/jsonschema/golangci.jsonschema.json",
+  "hadolint": "https://raw.githubusercontent.com/hadolint/hadolint/v2.15.1/contrib/hadolint.json",
+  "issueconfig": "https://www.schemastore.org/github-issue-config.json",
+  "issueforms": "https://www.schemastore.org/github-issue-forms.json",
+  "markdownlint": "https://raw.githubusercontent.com/DavidAnson/markdownlint/main/schema/markdownlint-config-schema.json",
+  "moonproject": "https://raw.githubusercontent.com/moonrepo/moon/v2.6.5/website/static/schemas/v2/project.json",
+  "moonworkspace": "https://raw.githubusercontent.com/moonrepo/moon/v2.6.5/website/static/schemas/v2/workspace.json",
+  "openvex": "https://raw.githubusercontent.com/openvex/spec/a68ccd19b15a9604d28ef66ebf33f27a772ba4ec/openvex_json_schema.json",
+  "renovate": "https://cdn.jsdelivr.net/npm/renovate@45.15.3/renovate-schema.json",
+  "ruff": "https://raw.githubusercontent.com/astral-sh/ruff/0.17.6/ruff.schema.json",
+  "rusttoolchain": "https://www.schemastore.org/rust-toolchain.json",
+  "ship": "https://raw.githubusercontent.com/GregoireF/ship-it/v0.1.2/schemas/ship.schema.json",
+  "tsconfig": "https://www.schemastore.org/tsconfig.json",
+  "typos": "https://raw.githubusercontent.com/crate-ci/typos/v1.52.2/config.schema.json"
+}

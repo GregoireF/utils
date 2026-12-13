@@ -1,0 +1,16 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://example.org/vex/EXAMPLE-2026-0001",
+  "author": "Example Maintainer",
+  "timestamp": "2026-12-11T00:00:00Z",
+  "version": 1,
+  "statements": [
+    {
+      "vulnerability": {"name": "EXAMPLE-2026-0001"},
+      "products": [{"@id": "pkg:generic/example@1.0.0"}],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "The example never calls the vulnerable function."
+    }
+  ]
+}

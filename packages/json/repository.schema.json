@@ -1,0 +1,193 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$defs": {
+        "Channel": {
+            "description": "#Stack and #Kind come from the catalog of kinds (norms/kinds.cue).",
+            "enum": [
+                "homebrew",
+                "scoop",
+                "winget",
+                "nix",
+                "aqua",
+                "npm",
+                "crates-io",
+                "pypi",
+                "nuget",
+                "github-packages",
+                "ghcr",
+                "github-release",
+                "velopack",
+                "vscode-marketplace"
+            ]
+        },
+        "Kind": {
+            "enum": [
+                "cli",
+                "library",
+                "application",
+                "site",
+                "web-app",
+                "api",
+                "action",
+                "workflow",
+                "mcp-server",
+                "agent-skill",
+                "vscode-extension",
+                "script",
+                "opentofu-module",
+                "k8s-app",
+                "infra"
+            ]
+        },
+        "Stack": {
+            "enum": [
+                "go",
+                "rust",
+                "typescript",
+                "dotnet",
+                "python",
+                "cue",
+                "docs",
+                "powershell",
+                "hcl",
+                "github-actions",
+                "kubernetes"
+            ]
+        }
+    },
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+        "areas": {
+            "type": "array",
+            "description": "The area/* labels ship sync creates.",
+            "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]+$"
+            },
+            "uniqueItems": true
+        },
+        "description": {
+            "type": "string",
+            "not": {
+                "const": ""
+            },
+            "pattern": "^.{1,350}$"
+        },
+        "distribution": {
+            "type": "array",
+            "items": {
+                "$ref": "#/$defs/Channel"
+            },
+            "uniqueItems": true
+        },
+        "features": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+                "codeScanning": {
+                    "anyOf": [
+                        true,
+                        {
+                            "type": "boolean"
+                        }
+                    ]
+                },
+                "devcontainer": {
+                    "type": "boolean"
+                },
+                "discussions": {
+                    "type": "boolean"
+                },
+                "pages": {
+                    "type": "boolean"
+                },
+                "scorecardPublish": {
+                    "anyOf": [
+                        true,
+                        {
+                            "type": "boolean"
+                        }
+                    ]
+                },
+                "wiki": {
+                    "type": "boolean"
+                }
+            },
+            "required": [
+                "codeScanning",
+                "scorecardPublish"
+            ]
+        },
+        "homepage": {
+            "type": "string",
+            "pattern": "^https://"
+        },
+        "kind": {
+            "$ref": "#/$defs/Kind"
+        },
+        "license": {
+            "enum": [
+                "MIT",
+                "Apache-2.0",
+                "MIT OR Apache-2.0"
+            ]
+        },
+        "lifecycle": {
+            "description": "No \"deleted\": deleting a repository is a human act, outside the schema.",
+            "enum": [
+                "active",
+                "archived"
+            ]
+        },
+        "name": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9._-]{1,100}$"
+        },
+        "otherStacks": {
+            "type": "array",
+            "description": "The other stacks of a monorepo (utils: Go, TypeScript, Python, Rust\npackages next to its CUE). Added on 2026-12-11; additive, so\nschemaVersion stays 1.",
+            "items": {
+                "$ref": "#/$defs/Stack"
+            },
+            "uniqueItems": true
+        },
+        "runtime": {
+            "description": "The runtime of a typescript repository; absent means Bun.",
+            "enum": [
+                "bun",
+                "node"
+            ]
+        },
+        "schemaVersion": {
+            "description": "Bumped when a field is removed or changes meaning; separate from the\nnorms' own schemaVersion.",
+            "const": 1
+        },
+        "stack": {
+            "$ref": "#/$defs/Stack"
+        },
+        "topics": {
+            "type": "array",
+            "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9][a-z0-9-]{0,49}$"
+            },
+            "maxItems": 20
+        },
+        "visibility": {
+            "enum": [
+                "public",
+                "private"
+            ]
+        }
+    },
+    "required": [
+        "description",
+        "features",
+        "kind",
+        "license",
+        "name",
+        "stack",
+        "visibility"
+    ]
+}

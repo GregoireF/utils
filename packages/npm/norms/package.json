@@ -1,0 +1,38 @@
+{
+  "name": "@gregoiref/norms",
+  "version": "0.0.0",
+  "description": "The GregoireF norms as data, with their TypeScript types.",
+  "license": "MIT OR Apache-2.0",
+  "author": "Grégoire Favreau",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GregoireF/utils.git",
+    "directory": "packages/npm/norms"
+  },
+  "homepage": "https://github.com/GregoireF/utils/tree/main/packages/npm/norms#readme",
+  "bugs": {
+    "url": "https://github.com/GregoireF/utils/issues"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "types.d.ts",
+    "norms.json",
+    "LICENSE-MIT",
+    "LICENSE-APACHE"
+  ],
+  "engines": {
+    "node": ">=22",
+    "bun": ">=1.2"
+  }
+}
