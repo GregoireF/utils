@@ -1,0 +1,12 @@
+# Downloaded by `vale sync`, not generated.
+configs/vale/styles/Microsoft/
+
+__pycache__/
+.ryl_cache/
+.ruff_cache/
+# moon's cache (ADR 0006)
+.moon/cache/
+# Build and test outputs of the packages (ADR 0023)
+packages/rust/target/
+node_modules/
+.coverage

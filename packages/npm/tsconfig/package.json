@@ -1,0 +1,27 @@
+{
+  "name": "@gregoiref/tsconfig",
+  "version": "0.0.0",
+  "description": "The GregoireF TypeScript configurations, generated from the fleet's norms.",
+  "license": "MIT-0",
+  "author": "Grégoire Favreau",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GregoireF/utils.git",
+    "directory": "packages/npm/tsconfig"
+  },
+  "exports": {
+    "./base.json": "./tsconfig.base.json",
+    "./bun.json": "./tsconfig.bun.json"
+  },
+  "homepage": "https://github.com/GregoireF/utils/tree/main/packages/npm/tsconfig#readme",
+  "bugs": {
+    "url": "https://github.com/GregoireF/utils/issues"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "files": [
+    "tsconfig.base.json",
+    "tsconfig.bun.json"
+  ]
+}

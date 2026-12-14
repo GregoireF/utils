@@ -1,0 +1,92 @@
+{
+  "biome": {
+    "url": "https://biomejs.dev/schemas/2.6.8/schema.json",
+    "sha256": "476cf79ecdb28f43919ce8bcfa0ae2520a5ce5f2140dd85598a5552d1aaff498",
+    "date": "2026-11-30"
+  },
+  "cargo": {
+    "url": "https://www.schemastore.org/cargo.json",
+    "sha256": "1b251ced4ea32a183cfa0c5bd1d9af5c1fa5757916af3fe6a2969a710b54619c",
+    "date": "2026-12-11"
+  },
+  "dependabot": {
+    "url": "https://www.schemastore.org/dependabot-2.0.json",
+    "sha256": "b0edc430881330bb95461efda998f0c3e9480daeb3d9770fd0bd0cced6942d16",
+    "date": "2026-11-30"
+  },
+  "globaljson": {
+    "url": "https://www.schemastore.org/global.json",
+    "sha256": "4386acc6ffd0077459e1ad07ee1098a4028279825e4f53c334fa4e437a8e632a",
+    "date": "2026-12-11"
+  },
+  "golangci": {
+    "url": "https://raw.githubusercontent.com/golangci/golangci-lint/v2.15.0/jsonschema/golangci.jsonschema.json",
+    "sha256": "5cb442c5db773516194b55da3cced80c0a3055584e59a31a2cd8875e9a76764d",
+    "date": "2026-12-11"
+  },
+  "hadolint": {
+    "url": "https://raw.githubusercontent.com/hadolint/hadolint/v2.15.1/contrib/hadolint.json",
+    "sha256": "63a87bfa435936317bfb0278cc6ec1e0cbb2b281e1d36c3fd8dd512471f6f909",
+    "date": "2026-11-30"
+  },
+  "issueconfig": {
+    "url": "https://www.schemastore.org/github-issue-config.json",
+    "sha256": "a2a6809b79fbdc97910faa76f8c2496731d12d14f543178fb5192c6ab7abbe40",
+    "date": "2026-12-11"
+  },
+  "issueforms": {
+    "url": "https://www.schemastore.org/github-issue-forms.json",
+    "sha256": "de3b1f1cf3394f88e441f3a7fdf53f3fe44203bd57459360f0d119e5d4165828",
+    "date": "2026-12-11"
+  },
+  "markdownlint": {
+    "url": "https://raw.githubusercontent.com/DavidAnson/markdownlint/main/schema/markdownlint-config-schema.json",
+    "sha256": "3d3abfe5721071e36cc42577cce98fcdbc932e928a8f19eab2f02ef5844622f4",
+    "date": "2026-11-30"
+  },
+  "moonproject": {
+    "url": "https://raw.githubusercontent.com/moonrepo/moon/v2.6.5/website/static/schemas/v2/project.json",
+    "sha256": "ee64be6a9182babb46fcb7af7518b8db21b3082b09ea170216b32ee2d8d68a40",
+    "date": "2026-12-12"
+  },
+  "moonworkspace": {
+    "url": "https://raw.githubusercontent.com/moonrepo/moon/v2.6.5/website/static/schemas/v2/workspace.json",
+    "sha256": "a98683381dd0f8973ea3aab7d4c3820f01aff3fe0721565d866c42c6da50154b",
+    "date": "2026-12-12"
+  },
+  "openvex": {
+    "url": "https://raw.githubusercontent.com/openvex/spec/a68ccd19b15a9604d28ef66ebf33f27a772ba4ec/openvex_json_schema.json",
+    "sha256": "5c488d50bbff330006803963fea0c3504479b672efa759bd3eaba4d3771cf7c4",
+    "date": "2026-12-11"
+  },
+  "renovate": {
+    "url": "https://cdn.jsdelivr.net/npm/renovate@45.15.3/renovate-schema.json",
+    "sha256": "869e3fa8d7c7dc23bbaed54669f531875a6e9d671807b8203ca0866db5cb7629",
+    "date": "2026-12-12"
+  },
+  "ruff": {
+    "url": "https://raw.githubusercontent.com/astral-sh/ruff/0.17.6/ruff.schema.json",
+    "sha256": "e22beff194362791a95adb55ee0a93ddaa51eb35a8f8886b9e790cd476523518",
+    "date": "2026-12-12"
+  },
+  "rusttoolchain": {
+    "url": "https://www.schemastore.org/rust-toolchain.json",
+    "sha256": "ee94614e9b7411d7dac5948c584bc0bc564e77633b89dd9b6236c19c307e1dc1",
+    "date": "2026-12-11"
+  },
+  "ship": {
+    "url": "https://raw.githubusercontent.com/GregoireF/ship-it/v0.1.2/schemas/ship.schema.json",
+    "sha256": "0da1072846080f5d071fd99647098435f3df1ba712f876e635b11e65630b93d0",
+    "date": "2026-12-11"
+  },
+  "tsconfig": {
+    "url": "https://www.schemastore.org/tsconfig.json",
+    "sha256": "4249c10813edb549ac025a61071128725a9e1f092873d63860a0ef81d2d8be42",
+    "date": "2026-12-11"
+  },
+  "typos": {
+    "url": "https://raw.githubusercontent.com/crate-ci/typos/v1.52.2/config.schema.json",
+    "sha256": "168e6e2ec1b6fae7aeb753154b86ef1110fe1d57a9ca5e2dcd503ec0f0db42c4",
+    "date": "2026-11-30"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://raw.githubusercontent.com/GregoireF/ship-it/v0.1.2/schemas/ship.schema.json",
+  "github": {
+    "labels": {
+      "areas": [
+        "norms",
+        "configs",
+        "schemas",
+        "packages",
+        "tools",
+        "community",
+        "docs"
+      ]
+    }
+  }
+}

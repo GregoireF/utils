@@ -1,0 +1,26 @@
+{
+  "name": "@gregoiref/biome-config",
+  "version": "0.0.0",
+  "description": "The GregoireF Biome configuration, generated from the fleet's norms.",
+  "license": "MIT-0",
+  "author": "Grégoire Favreau",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GregoireF/utils.git",
+    "directory": "packages/npm/biome-config"
+  },
+  "exports": {
+    ".": "./biome.json",
+    "./biome.json": "./biome.json"
+  },
+  "homepage": "https://github.com/GregoireF/utils/tree/main/packages/npm/biome-config#readme",
+  "bugs": {
+    "url": "https://github.com/GregoireF/utils/issues"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "files": [
+    "biome.json"
+  ]
+}
